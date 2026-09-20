@@ -26,3 +26,6 @@ Load DB state into your docker container (Arch-Linux):
 docker exec -i animewatch-db mysql -uroot -ppw animewatch < /home/user/YOUR_BACKUP_DIRECTORY/anime_watchlist_backup.sql
 
 For a default DB state, use the Entity-Classes for reference to create a MySQL template (I currently don't have time to upload one).
+
+To export a backup from the db, use:
+docker exec animewatch-db mysqldump -uroot -ppw animewatch > /home/user/YOUR_BACKUP_DIRECTORY/backup_YYYY-MM-DD.sql
